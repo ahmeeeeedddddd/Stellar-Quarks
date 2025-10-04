@@ -1,0 +1,13 @@
+# Folders to exclude
+data/
+nasa/
+node_modules/
+teeth_model/
+tess_models/
+uploads/
+
+# Optional: Common additions
+*.pyc
+__pycache__/
+.env
+.DS_Store
